@@ -1,7 +1,7 @@
 {
-  "version": "1.2.7",
-  "versionCode": 17,
-  "url": "https://github.com/Yeol-James/room-display-release/releases/download/v1.2.7/room-display-1.2.7.apk",
-  "sha256": "8483ff03020eb117bcb3d04be068bb28b605ed66f7dabe1f992e7bfb6c4a47ff",
-  "notes": "업데이트 결과를 반복해서 기록하던 문제 수정"
+  "version": "1.2.8",
+  "versionCode": 18,
+  "url": "https://github.com/Yeol-James/room-display-release/releases/download/v1.2.8/room-display-1.2.8.apk",
+  "sha256": "b145b8e5c88f63ec4aff72ed5031efc901ecee42bc5a3799d8b25648c19abe1a",
+  "notes": "Wi-Fi 온라인 업데이트 시험(기능 변경 없음)"
 }
