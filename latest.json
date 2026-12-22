@@ -1,7 +1,7 @@
 {
-  "version": "1.2.8",
-  "versionCode": 18,
-  "url": "https://github.com/Yeol-James/room-display-release/releases/download/v1.2.8/room-display-1.2.8.apk",
-  "sha256": "b145b8e5c88f63ec4aff72ed5031efc901ecee42bc5a3799d8b25648c19abe1a",
-  "notes": "Wi-Fi 온라인 업데이트 시험(기능 변경 없음)"
+  "version": "1.2.9",
+  "versionCode": 19,
+  "url": "https://github.com/Yeol-James/room-display-release/releases/download/v1.2.9/room-display-1.2.9.apk",
+  "sha256": "2713f87d59b76d5cd3b84bed674eddb1bf0ea81ed6b205cf7f570ba59bc0daa8",
+  "notes": "화면을 누르면 [뒤로가기] → 비밀번호 4자리 → 태블릿 홈으로 나가기"
 }
